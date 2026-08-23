@@ -1,0 +1,21 @@
+* { box-sizing: border-box; font-family: Tahoma, sans-serif; margin: 0; padding: 0; }
+body { background: #f0f2f5; display: flex; justify-content: center; align-items: center; height: 100vh; }
+.hidden { display: none !important; }
+.card { background: white; padding: 20px; border-radius: 8px; box-shadow: 0 2px 10px rgba(0,0,0,0.1); display: flex; flex-direction: column; gap: 10px; width: 300px; }
+input, button { padding: 10px; border: 1px solid #ccc; border-radius: 4px; }
+button { background: #0084ff; color: white; border: none; cursor: pointer; }
+button:hover { background: #006bce; }
+
+#app-container { display: flex; width: 800px; height: 500px; background: white; border-radius: 8px; overflow: hidden; box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
+.sidebar { width: 30%; border-left: 1px solid #eee; padding: 15px; display: flex; flex-direction: column; gap: 10px; background: #fafafa; }
+.chat-area { width: 70%; display: flex; flex-direction: column; }
+#chat-header { padding: 15px; border-bottom: 1px solid #eee; font-weight: bold; background: #f9f9f9; }
+#messages-list { flex: 1; padding: 15px; overflow-y: auto; display: flex; flex-direction: column; gap: 8px; }
+.message-input { padding: 10px; display: flex; gap: 5px; border-top: 1px solid #eee; }
+.message-input input { flex: 1; }
+
+.msg { max-width: 70%; padding: 8px 12px; border-radius: 12px; word-break: break-word; }
+.msg.sent { align-self: flex-start; background: #0084ff; color: white; }
+.msg.received { align-self: flex-end; background: #e4e6eb; color: black; }
+#friends-list li { padding: 8px; cursor: pointer; border-bottom: 1px solid #eee; border-radius: 4px; list-style: none; }
+#friends-list li:hover { background: #e4e6eb; }
