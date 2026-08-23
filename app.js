@@ -1,5 +1,5 @@
 const SUPABASE_URL = "https://jqieckvydpwyitearyfg.supabase.co";
-const SUPABASE_KEY = "اینجا_کلید_طولانی_anon_را_بگذار";
+const SUPABASE_KEY = "sb_publishable_wz7DIMoz1lySeDUZyLb5Aw_Yc-WAxFJ";
 
 const supabase = supabase.createClient(SUPABASE_URL, SUPABASE_KEY);
 
